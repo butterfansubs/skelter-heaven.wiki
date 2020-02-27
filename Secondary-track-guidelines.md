@@ -21,7 +21,7 @@ SkelterSubs is a serious sub group that wants to do well, but is misinformed abo
 
 ## ED
 
-- You think subtitles are the same as closed captions. You think important sound effects should be in the subs, enclosed in \[square brackets].
+- ~~You think subtitles are the same as closed captions. You think important sound effects should be in the subs, enclosed in \[square brackets].~~
 - You are okay with three-liners as long as the third line is caused by a sound effect.
 - You still don't know when to use "they're" vs "there" vs "their".
 - Sometimes you can't remember if a word uses "ei" or "ie".
