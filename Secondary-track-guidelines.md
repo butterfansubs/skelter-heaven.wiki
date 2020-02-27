@@ -26,6 +26,7 @@ SkelterSubs is a serious sub group that wants to do well, but is misinformed abo
 - You still don't know when to use "they're" vs "there" vs "their".
 - Sometimes you can't remember if a word uses "ei" or "ie".
 - You don't know how to type fancy characters like em-dashes, so you stick with characters in the ASCII range.
+- If a line is too long, you make it fit by shrinking the font size. Kind of like how you increased the size of all your periods to make your essay fill more pages that it normally would back in high school.
 
 ## TM
 
