@@ -1,6 +1,6 @@
 Below is the list of roles and their associated personas. Embody these personas as you do your work and you'll be able to achieve the quality of subs that we're looking for more easily.
 
-Whether or not you take inspiration from Hadena is up to you, but remember: we're not trying to emulate [Hadena](http://www.crymore.net/2012/01/23/the-horrors-of-helping-hadena/).
+Whether or not you take inspiration from [Hadena](http://www.crymore.net/2012/01/23/the-horrors-of-helping-hadena/) is up to you, but remember: we're not trying to emulate Hadena.
 
 Remember: incompetent subbing is not the same as lazy subbing. Lazy subbing in some cases might actually turn out better than incompetent subbing, so don't be lazy.
 
