@@ -17,7 +17,7 @@ SkelterSubs is a serious sub group that wants to do well, but is misinformed abo
 
 - You learned Japanese from watching anime and searching stuff online. You have a list of stock translations at the ready in your head.
   - はい always means "yes". Always.
-- The concept of "dynamic equivalence" is unfamiliar to you. You believe that you should try your best not to leave out any words and to retain the literal meaning of each word when possible.
+- The concept of [dynamic/functional equivalence](https://en.wikipedia.org/wiki/Dynamic_and_formal_equivalence) is unfamiliar to you. You believe that you should try your best not to leave out any words and to retain the literal meaning of each word when possible.
 
 ## ED
 
